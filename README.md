@@ -44,6 +44,10 @@ The scorecard covers five commercial questions.
 | Who pays? | A budget owner, a payment event and evidence of repeat use |
 | Can it make money? | Contribution after support, free usage, acquisition and maintenance |
 
+## [Where free agent use ends](examples/monetisation.md)
+
+Compare seven founder offers and two documented agent responses. Design the first useful free result, the paid next step and how the agent continues after approval.
+
 ## [Case library](examples/README.md)
 
 Start with two different businesses a founder could build.
