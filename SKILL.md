@@ -9,9 +9,11 @@ Ask what becomes more valuable as intelligence gets cheaper. Find work worth doi
 
 If the brief is sparse, state the smallest useful assumption and proceed. When a missing constraint would reverse the verdict, ask one focused question.
 
-## Use case evidence selectively
+## Start with a founder decision
 
-For a strategic assessment, skim the [case index](examples/README.md). Load one entry with the same commercial mechanism and, when useful, one contrasting entry. Skip weak analogies. Describe the transferable lesson, the most important difference and one observation that would reverse the recommendation. Link the original source for factual claims. Recheck time-sensitive claims for live decisions. A case suggests a test and cannot supply the prospect’s demand, economics or causality. Keep hypothetical exercises separate. For a full fictional assessment see [spare parts](examples/spare-parts.md).
+For a strategic assessment, skim the [case index](examples/README.md). Prefer an independent operator with a similar customer job, distribution route and starting assets. Ask whether the agent can execute a recurring action ([Postiz](examples/postiz.md)) or whether the user needs a working surface inside the conversation ([MagicPath](examples/magicpath.md)). Consider both even without exclusive data. Keep platform launches as competitive context. Read only the nearest case and a useful counterexample. Skip weak analogies.
+
+Give the founder one move to copy, one advantage they cannot assume, and a low-cost test that still works without featuring or a lab partnership. Separate customer acquisition from task execution. Explain who pays for inference and what the supplier still pays. Test economics without subsidised inference. Distinguish company MRR from channel-attributed ARR, cash, profit and retained cohorts. Check dates against launch timing and renewals. Flag conflicting numbers and source incentives. Link original evidence and recheck changing claims. A comparison cannot establish causation. For a fictional worked exercise see [spare parts](examples/spare-parts.md).
 
 ## Choose the comparison
 
