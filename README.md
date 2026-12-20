@@ -30,7 +30,11 @@ Or read the [standalone instructions](SKILL.md) and use them with your agent. No
 
 ## What you get
 
-A decision to **build, test, pivot, defer or reject**, the strongest argument against it and an experiment with a stopping rule. The skill assesses five questions separately.
+A decision to **Build, Test, Pivot, Defer or Kill**, the strongest argument against it and an experiment with a stopping rule. The default is a bootstrapped digital business that can start without exclusive data. Supply different constraints when needed.
+
+The skill compares computed knowledge, deterministic computation, execution, interactive workspaces, historical intelligence, verification, persistent state and platform distribution. It names the strongest substitute, compares pricing models and proposes a concrete redesign before ruling an idea out.
+
+The scorecard covers five commercial questions.
 
 | Question | Evidence to look for |
 |---|---|
@@ -46,6 +50,8 @@ Start with two different businesses a founder could build.
 
 - [Postiz](examples/postiz.md) lets an agent take a recurring action across connected accounts. See why a company revenue milestone is different from revenue caused by MCP.
 - [MagicPath](examples/magicpath.md) gives ChatGPT users a canvas to inspect and edit their work. See how to test the idea without assuming directory promotion or free inference.
+
+Explore [Hypit’s video runtime](examples/hypit.md), [ContextBolt’s saved context](examples/contextbolt.md), [PlugKit’s account pricing](examples/plugkit.md), [PropETL’s validation rules](examples/propetl.md) and [a launch with 35 servers and no reported users](examples/alexcodebytes.md).
 
 The [case library](examples/README.md) keeps founder playbooks separate from competitive context, including [what happens when a platform packages your workflow](examples/claude-finance.md). Each case identifies limits and proposes an experiment.
 
