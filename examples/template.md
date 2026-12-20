@@ -19,6 +19,10 @@ Describe the event with date, attribution, unit, denominator and comparison wher
 
 Separate company-wide revenue from channel-specific results. Record the measurement window, renewal eligibility, source and any conflicting figures. Mark annualised calculations explicitly.
 
+## Free access and upgrade
+
+Trace the first usable result, quota or expiry, payer, price, later expansion and what happens to unfinished work. Cite pricing separately from an actual in-agent upgrade message. Mark unknowns. Keep suggested experiments distinct from observed conversion evidence. See [the upgrade guide](monetisation.md).
+
 ## Limits
 
 Identify a missing fact, competing explanation and any commercial interest in the source.
