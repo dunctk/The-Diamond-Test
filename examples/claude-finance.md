@@ -1,5 +1,5 @@
 ---
-pattern: complement
+pattern: platform-competition
 event_date: "2026-05-05"
 checked: "2026-12-20"
 evidence: "Templates and connectors announced"
@@ -7,7 +7,7 @@ evidence: "Templates and connectors announced"
 
 # Claude and financial data providers
 
-**Which inputs still matter when the platform owns the workflow?**
+**Could the platform package our paid workflow?**
 
 ## Observed
 
@@ -18,6 +18,8 @@ Anthropic announced ten financial workflow templates and described connections t
 The announcement does not disclose provider-level sales, selection rates or exclusivity. An established provider’s licensed catalogue is a poor proxy for a startup starting with public records.
 
 ## Diamond Test interpretation
+
+Treat this as a competitive warning for a startup selling a templated finance workflow. A licensed data provider occupies a different position. The release alone does not demonstrate lost customers or closures.
 
 For public inputs, investigate whether history, identifier matching, revisions and source lineage change the answer. Count the cost of maintaining them. The case supports the possibility of complementarity, not a forecast of demand.
 
