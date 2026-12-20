@@ -40,7 +40,13 @@ A decision to **build, test, pivot, defer or reject**, the strongest argument ag
 | Who pays? | A budget owner, a payment event and evidence of repeat use |
 | Can it make money? | Contribution after support, free usage, acquisition and maintenance |
 
-## A quick example
+## [Case library](examples/README.md)
+
+What happens when an AI company ships your workflow? Compare [Claude Code Review](examples/claude-code-review.md) with [Claude’s data partners](examples/claude-finance.md). One release puts a task inside the platform. The other shows why a platform might still buy or connect to a specialist input.
+
+The [full index](examples/README.md) also covers a shutdown, a checkout change, property search, paid acquisition and metered infrastructure. Each case separates observations from interpretation and suggests a test that could prove the analogy wrong.
+
+## A fictional worked example
 
 A shop sells a valve labelled “fits M2”. A manufacturer bulletin limits it to a particular range of serial numbers. A shopping assistant can find the cheapest valve. A repair workshop might pay for a tool that catches the wrong order before dispatch.
 
