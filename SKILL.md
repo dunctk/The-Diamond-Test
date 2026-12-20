@@ -7,7 +7,8 @@ description: Find and stress-test digital businesses that AI agents will choose 
 
 Ask what becomes more valuable as intelligence gets cheaper. Find work worth doing once, maintaining continuously or executing with permission. Treat the diamond as a hypothesis about reusable structure. Give a clear commercial decision even if the answer is to walk away.
 
-If the brief is sparse, state the smallest useful assumption and proceed. When a missing constraint would reverse the verdict, ask one focused question.
+
+Default to a purely digital business a solo founder or small team can bootstrap using permitted public inputs. State assumptions about time, skills and budget. Accept existing private assets, services or larger teams when supplied. Give an immediate assessment. Ask one focused question only if the answer could reverse the decision and cannot be inferred. Use conditional branches if useful.
 
 ## Start with a founder decision
 
@@ -16,6 +17,8 @@ For a strategic assessment, skim the [case index](examples/README.md). Prefer an
 Give the founder one move to copy, one advantage they cannot assume, and a low-cost test that still works without featuring or a lab partnership. Separate customer acquisition from task execution. Explain who pays for inference and what the supplier still pays. Test economics without subsidised inference. Distinguish company MRR from channel-attributed ARR, cash, profit and retained cohorts. Check dates against launch timing and renewals. Flag conflicting numbers and source incentives. Link original evidence and recheck changing claims. A comparison cannot establish causation. For a fictional worked exercise see [spare parts](examples/spare-parts.md).
 
 ## Choose the comparison
+
+- **Stress-test** — Take a specific idea, state the cheapest credible substitute and identify the first assumption to disprove before building.
 
 - **Discover** — Start with recurring jobs that people already spend time or money completing. Look for actual traces of repeated searches, failed tool calls, manual reconciliation, brittle scripts, costly exceptions and requests for integrations. Generate diverse mechanisms including at least one without a dataset. Default to three distinct candidates. Compare on the same evidence and go deep on the strongest. Allow no winner.
 - **Pivot** — Inspect the actual product, public offer, available code, usage and revenue evidence as relevant. Separate shipped assets from plans. Compare keeping the business as is, exposing its best capability directly and changing what it sells. Identify what to preserve, stop and build. Protect existing revenue with a reversible test.
@@ -32,6 +35,29 @@ For live decisions verify named competitors, substitutes, pricing, source rights
 4. **Test selection twice.** At integration time specify how a builder discovers, trusts, authenticates, prices and tests it. At runtime propose one narrowly named tool with a short description, minimal typed inputs and compact result, freshness, evidence on demand, unknown vs no match, recoverable errors and a reason to abstain. Validate external input at runtime. Include an ambiguous request and a negative control where calling would be wrong. Separate explicitly requested calls from spontaneous selection among alternatives. Describe an independent distribution route if ChatGPT stops surfacing it.
 5. **Find the payment event.** Offer a useful free result and a specific paid increment such as ongoing monitoring, batch verification, saved state or authorised execution. Explain why free HTML, cached answers or the source API cannot satisfy that paid job. Choose the simplest price unit aligned with buyer value. Verify billing and authorisation paths before claiming automatic payment. Model free usage as a cost. A popular app may be a loss.
 6. **Test accumulation.** Specify the permissioned observation, correction or validated outcome that would improve the next release, how to measure improvement on held-out cases and how fast a rival can catch up. Demand logs reveal friction, not ground truth. Include storage, privacy, refresh and human review costs. Allow a durable maintenance advantage without a data flywheel.
+
+## Compare business architectures before ruling
+
+Screen all eight options for each serious candidate. Compare the current offer with the best alternative and a combination only if it improves the same buyer’s outcome. State why weaker options fail briefly. Do not pad the answer with eight speculative products.
+
+| What customers could buy | Diagnostic question |
+|---|---|
+| Computed knowledge | Which source joins, exceptions or combinations are costly to reconstruct? |
+| Deterministic computation | Which constraint must hold every time, including at the boundary? |
+| Execution | Which authorised action must complete, survive a retry and return a receipt? |
+| Interactive workspace | Where must a human see, change or compare something before proceeding? |
+| Historical intelligence | Which past observation cannot be recovered from today's data? |
+| Verification | Which costly mistake can independent evidence prevent? |
+| Persistent state | What needs to survive across sessions, users or tools, with consent and export? |
+| Platform distribution | Can a new channel profitably acquire buyers for an existing product? Treat placement as temporary. |
+
+Try to absorb the idea into model memory, one search, a saved prompt, a copied result and a native workflow. Name the single most damaging substitute. For the strongest design, trace one example from input through offline compilation, validation, drift detection and invalidation to live execution and a typed response. Include one exception or stale result. If no build pipeline is needed, identify what remains expensive to operate.
+
+## Choose a payment model
+
+Compare subscription, metered calls, verified outcomes and transaction commission against the same workload. Eliminate poor fits with reasons. Select one model and its nearest alternative. Identify authoriser, payer, billable event, spending limit, failed or duplicated work, disputes and refunds. For outcome fees define independent acceptance. For commission establish that the transaction is attributable and permitted. Separate who funds inference from how the product earns revenue. Recalculate with the tool operator paying for generation and without featured placement.
+
+If payments by agents are material, compare ordinary account billing with a relevant protocol or gateway such as x402 or paidTool. Check current first-party documentation for actual client support, authentication, payment approval, settlement, fees and portability. Date the evidence. Never assume an MCP client can pay. Treat unverified support as an open dependency and give a fallback. Do not initiate payments.
 
 ## Separate the website, the capability and the app
 
@@ -59,8 +85,10 @@ For a paid account per month compute contribution = net receipts less variable s
 
 Return a compact decision brief, scaling depth to the request.
 
-- Lead with **build, test, pivot, defer or reject** and the strongest reason it might be wrong.
-- Prefer test when a pivot depends on unproven willingness to pay. For mixed results, retain a useful free channel only if its acquisition value covers its cost. If buyers pay but routing fails, test direct distribution. If routing succeeds but nobody pays, revisit the buyer before adding features. Label arithmetic based on supplied assumptions as conditional.
+- Lead with **Build, Test, Pivot, Defer or Kill** and the strongest reason it might be wrong.
+- Always give a compact scorecard covering absorption risk, reusable work, selection, payment and contribution. Use evidence levels, never a blended score. Name the biggest vulnerability and give a concrete redesign showing what to keep, remove and build, the free proof, paid action, buyer and smallest viable implementation.
+- Before Kill, attempt one materially different design that preserves the customer problem. Reapply the same substitute, cost and payment tests. Explain why the redesign also fails or choose Test or Pivot if it survives. Do not recommend a speculative rebuild just to save an idea. State what evidence could reopen it.
+- Prefer Test when a pivot depends on unproven willingness to pay. For mixed results, retain a useful free channel only if its acquisition value covers its cost. If buyers pay but routing fails, test direct distribution. If routing succeeds but nobody pays, revisit the buyer before adding features. Label arithmetic based on supplied assumptions as conditional.
 - Mark demand, routing, durability, payment and contribution separately as supported, contradicted or unknown. Include one reason per verdict. Never average away a fatal dependency. Require demonstrated buyer behaviour, task advantage and viable economics before recommending scale.
 - Show the free feature threat, surviving asset, example call and buyer economics for the leading option. Distinguish current evidence from a proposed product.
 - End with the cheapest decisive experiment. Predeclare sample, timebox, spend cap, baseline, pass and stop thresholds and action for mixed results. Label proposed thresholds as judgement calls. Use representative unbranded tasks with independent ground truth, stale or missing inputs and negative controls. Compare matched runs with and without access. Track eligible opportunities, voluntary selections, correct completions, retries, cost per success, repeat use and paid conversion by cohort. Exclude staff, automated probes and duplicate retries. If exposure is unobservable, report it as unknown and use a controlled trial. Test real willingness to pay separately from routing. Do not equate synthetic success with market adoption.
