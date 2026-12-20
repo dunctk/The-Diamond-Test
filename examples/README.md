@@ -8,6 +8,13 @@ Start with the bottleneck in a real customer’s workflow. These examples show d
 |---|---|---|
 | Get the work done again tomorrow | [Postiz — Nevo David](postiz.md) made an existing scheduler operable by agents | $567,916 company MRR snapshot. Increment from agents unknown. |
 | See, edit and save the result here | [MagicPath — Pietro Schirano](magicpath.md) embedded an interactive canvas in ChatGPT | $500k first-week ARR attributed to the app by the founder. Long-term retention unknown. |
+| Create repeatable video variations | [Hypit — Alvin Chen and team](hypit.md) — give coding agents an editable video workflow | $8,925 company MRR |
+| Keep a decision usable across sessions | [ContextBolt — David Hamilton](contextbolt.md) — sell live SEO data and persistent working context separately | $1,150 company MRR |
+| Manage several connected accounts | [PlugKit — Antoine Blanco](plugkit.md) — price a recurring agent action by connected accounts | $20,747 company MRR |
+| Catch costly data import errors | [PropETL — Moez Sr.](propetl.md) — compile domain rules into a preflight check | $98 trailing 30-day revenue, no active subscriptions |
+| Avoid building billing before finding buyers | [35 MCP servers — Oleksandr](alexcodebytes.md) — test one distribution path before expanding a catalogue | Founder reported zero users and revenue |
+
+Revenue figures are historical snapshots. Dates on billing cases refer to the measurement, not the product launch. A payment connection supports company totals only. Customer acquisition, channel attribution, inference costs and renewal rates remain unknown unless separately documented.
 
 **Which would you try first?** If the user can describe the desired result and walk away, prototype a reliable action. If they need to inspect and change it, prototype an interactive surface. Test the smallest useful step before building both.
 
@@ -28,6 +35,9 @@ Use these to challenge a proposal. A frontier lab release establishes a competin
 The original entries were checked on 20 December 2026. Unknown dates indicate undated evidence. Use the date in each file for future checks.
 
 ## Counterexamples to check
+
+- **Does a billing option create demand?** Compare PlugKit’s account pricing with the 35-server launch. Establish reach and repeated use before adding payment methods.
+- **Is a technical advantage enough?** Compare PropETL’s validation rules with Hypit’s editable runtime. Test what buyers continue paying for after they see the result.
 
 - **An agent might replace us.** Compare Claude Code Review with Claude’s financial connectors. Find the part of your workflow the platform can ship and the part it still has to source.
 - **Our app is getting calls.** Compare Rightmove, Evernote and Browserbase. Being available, acquiring paying customers through ads and billing for runtime are three distinct observations.
