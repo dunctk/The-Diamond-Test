@@ -7,7 +7,11 @@ description: Find and stress-test digital businesses that AI agents will choose 
 
 Ask what becomes more valuable as intelligence gets cheaper. Find work worth doing once, maintaining continuously or executing with permission. Treat the diamond as a hypothesis about reusable structure. Give a clear commercial decision even if the answer is to walk away.
 
-If the brief is sparse, state the smallest useful assumption and proceed. When a missing constraint would reverse the verdict, ask one focused question. For a sample decision and reusable test cases see [the worked example](examples/spare-parts.md).
+If the brief is sparse, state the smallest useful assumption and proceed. When a missing constraint would reverse the verdict, ask one focused question.
+
+## Use case evidence selectively
+
+For a strategic assessment, skim the [case index](examples/README.md). Load one entry with the same commercial mechanism and, when useful, one contrasting entry. Skip weak analogies. Describe the transferable lesson, the most important difference and one observation that would reverse the recommendation. Link the original source for factual claims. Recheck time-sensitive claims for live decisions. A case suggests a test and cannot supply the prospect’s demand, economics or causality. Keep hypothetical exercises separate. For a full fictional assessment see [spare parts](examples/spare-parts.md).
 
 ## Choose the comparison
 
