@@ -1,5 +1,7 @@
 # The Diamond Test case library
 
+[Where free agent use ends](monetisation.md) compares trial rules, account limits, credits, paid features and in-agent upgrade messages across the library.
+
 ## Founder playbooks
 
 Start with the bottleneck in a real customer’s workflow. These examples show different ways to sell a capability that complements the model.
