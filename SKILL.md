@@ -59,6 +59,12 @@ Compare subscription, metered calls, verified outcomes and transaction commissio
 
 If payments by agents are material, compare ordinary account billing with a relevant protocol or gateway such as x402 or paidTool. Check current first-party documentation for actual client support, authentication, payment approval, settlement, fees and portability. Date the evidence. Never assume an MCP client can pay. Treat unverified support as an open dependency and give a fallback. Do not initiate payments.
 
+## Design the free-to-paid transition
+
+For any commercial recommendation include one concrete path from first verified result to paid continuation. Consult [the upgrade guide](examples/monetisation.md) when designing pricing or reviewing a funnel. Separate free connection, free service, temporary trial and customer-funded inference. State the trial or quota, who pays, what triggers the first charge, what increases spend later, and why that timing fits the job. Consider a one-off sale or paid pilot if free use would deliver the entire value.
+
+Write the actual short message a user would see and the structured response an agent needs. Include what completed, what remains blocked, any free alternative or reset, price, renewal, approval and safe resumption. Never treat a retryable failure as a sales opportunity. Separate published plan terms, documented tool responses, observed conversions and your proposed design. Compare against one alternative using verified first wins, paid resumes, eligible renewals and contribution after free usage.
+
 ## Separate the website, the capability and the app
 
 For channel choices and portfolio reviews, make three decisions separately. A viable niche website can have a weak standalone app. A useful shared engine can serve several independent brands.
