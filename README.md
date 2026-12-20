@@ -1,0 +1,55 @@
+# The Diamond Test
+
+**If a frontier AI company shipped your core feature for free tomorrow, what would customers still pay you for?**
+
+The Diamond Test is an agent skill for founders choosing what to build, deciding whether to pivot, or working out which parts of an existing business deserve an AI app.
+
+A diamond gets its properties from how its atoms are arranged. A digital business can start with the same public information as everyone else. Its value might come from how it connects the records, catches exceptions and keeps answers current. The test asks whether that work is worth paying for as AI gets cheaper.
+
+## Install
+
+```bash
+npx skills add dunctk/The-Diamond-Test
+```
+
+Or read the [standalone instructions](SKILL.md) and use them with your agent. No API key or companion skill is required. Access to current sources and analytics helps the agent verify claims.
+
+## Try it
+
+**Find a business**
+
+> Use $diamond-test to find three recurring jobs in independent repair shops that an AI agent would delegate. Include one idea that needs no exclusive dataset. Tell me which experiment to run first.
+
+**Challenge a product**
+
+> Use $diamond-test on my comparison site. Assume browsing and code execution are free. Which part could still earn money, and what evidence would make you walk away?
+
+**Decide whether to combine products**
+
+> Use $diamond-test on my two niche websites. Should they share a ChatGPT app, a backend, a subscription, or none of those? Identify one request that genuinely benefits from both.
+
+## What you get
+
+A decision to **build, test, pivot, defer or reject**, the strongest argument against it and an experiment with a stopping rule. The skill assesses five questions separately.
+
+| Question | Evidence to look for |
+|---|---|
+| Is the job worth solving? | Repeated work, real workarounds and the cost of getting it wrong |
+| Would an agent choose the tool? | Unprompted selection and correct completions against a strong alternative |
+| What survives a model upgrade? | Maintained rules, evidence, permissions or history a rival must reproduce |
+| Who pays? | A budget owner, a payment event and evidence of repeat use |
+| Can it make money? | Contribution after support, free usage, acquisition and maintenance |
+
+## A quick example
+
+A shop sells a valve labelled “fits M2”. A manufacturer bulletin limits it to a particular range of serial numbers. A shopping assistant can find the cheapest valve. A repair workshop might pay for a tool that catches the wrong order before dispatch.
+
+[Read the worked example](examples/spare-parts.md) for a sample verdict, six test cases, break-even maths and a paid pilot. All figures are illustrative.
+
+## Related skills
+
+- [Obvious in Retrospect](https://github.com/dunctk/obvious-in-retrospect) helps uncover overlooked ideas. Run it first when you need more options, then use The Diamond Test to challenge the business case.
+- [Computed Knowledge SEO](https://github.com/marketingskills/computed-knowledge-seo) helps turn useful combinations of data into publishable facts.
+- [Marketing Skills](https://github.com/marketingskills) collects more tools for product, search and growth.
+
+Created by [Duncan Trevithick](https://github.com/dunctk) · [MIT licence](LICENSE)
