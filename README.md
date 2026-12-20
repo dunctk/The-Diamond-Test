@@ -42,9 +42,12 @@ A decision to **build, test, pivot, defer or reject**, the strongest argument ag
 
 ## [Case library](examples/README.md)
 
-What happens when an AI company ships your workflow? Compare [Claude Code Review](examples/claude-code-review.md) with [Claude’s data partners](examples/claude-finance.md). One release puts a task inside the platform. The other shows why a platform might still buy or connect to a specialist input.
+Start with two different businesses a founder could build.
 
-The [full index](examples/README.md) also covers a shutdown, a checkout change, property search, paid acquisition and metered infrastructure. Each case separates observations from interpretation and suggests a test that could prove the analogy wrong.
+- [Postiz](examples/postiz.md) lets an agent take a recurring action across connected accounts. See why a company revenue milestone is different from revenue caused by MCP.
+- [MagicPath](examples/magicpath.md) gives ChatGPT users a canvas to inspect and edit their work. See how to test the idea without assuming directory promotion or free inference.
+
+The [case library](examples/README.md) keeps founder playbooks separate from competitive context, including [what happens when a platform packages your workflow](examples/claude-finance.md). Each case identifies limits and proposes an experiment.
 
 ## A fictional worked example
 
