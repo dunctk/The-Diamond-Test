@@ -9,9 +9,15 @@ evidence: "narrowest supported claim"
 
 **What decision does this help resolve?**
 
+## Founder move or platform event
+
+Name the operator, starting assets, customer job and product change. Explain how customers found it and who paid for execution.
+
 ## Observed
 
 Describe the event with date, attribution, unit, denominator and comparison where known.
+
+Separate company-wide revenue from channel-specific results. Record the measurement window, renewal eligibility, source and any conflicting figures. Mark annualised calculations explicitly.
 
 ## Limits
 
@@ -20,6 +26,10 @@ Identify a missing fact, competing explanation and any commercial interest in th
 ## Diamond Test interpretation
 
 Identify what got cheaper, what still costs work, who chooses the tool and who might pay. Mark inferences explicitly.
+
+## What to copy
+
+Give one action a small team can reproduce and an advantage it cannot assume. For a platform event, explain whose business it threatens instead.
 
 ## Test for a similar business
 
