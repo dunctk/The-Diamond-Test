@@ -46,11 +46,13 @@ The scorecard covers five commercial questions.
 
 ## [Where free agent use ends](examples/monetisation.md)
 
-Compare seven founder offers and two documented agent responses. Design the first useful free result, the paid next step and how the agent continues after approval.
+Compare eight founder offers and two documented agent responses. Design the first useful free result, the paid next step and how the agent continues after approval.
 
 ## [Case library](examples/README.md)
 
-Start with two different businesses a founder could build.
+Start with three distinct founder playbooks.
+
+- [Context.dev](examples/context-dev.md) lets agents evaluate a real capability before account creation, then refer the human to signup. The founder reports about 7% of daily signups from keyless use; paid conversion is unknown.
 
 - [Postiz](examples/postiz.md) lets an agent take a recurring action across connected accounts. See why a company revenue milestone is different from revenue caused by MCP.
 - [MagicPath](examples/magicpath.md) gives ChatGPT users a canvas to inspect and edit their work. See how to test the idea without assuming directory promotion or free inference.
