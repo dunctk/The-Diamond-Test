@@ -2,12 +2,13 @@
 
 **Who gets a useful result, what triggers the next decision, and who can approve it?**
 
-Public evidence checked 20 December 2026. These are advertised offers and documented responses. No authenticated checkout or conversion experiment was performed. Prices are USD. Follow the sources again before quoting current terms.
+Public evidence checked 20–21 December 2026. These are advertised offers and documented responses. No authenticated checkout or conversion experiment was performed. Prices are USD. Follow the sources again before quoting current terms.
 
-## Seven founder cases
+## Eight founder cases
 
 | Product | How someone tries it | Where money enters | What remains unknown |
 |---|---|---|---|
+| [Context.dev](context-dev.md) · [keyless launch](https://www.context.dev/blog/web-search-and-scrape-without-an-api-key) · [pricing](https://www.context.dev/pricing) | Basic search/scrape before account or key, subject to rate limits. Authenticated free plan has 1,000 monthly credits. | Account required for advanced options/production; paid credits or subscriptions are separate. | Founder reports ~7% of daily signups from keyless; anonymous-to-paid conversion, costs and retention unknown. |
 | [Postiz](postiz.md) · [plans](https://postiz.com/pricing) · [MCP guide](https://postiz.com/mcp) | Hosted trial for seven days. The guide suggests checking connected channels before scheduling. | Hosted plans start at $29/month for five channels. All include MCP, CLI and API. The next plan offers ten channels at $39/month. | Exact prompt at expiry and conversion by client. The hosted comparison excludes self-hosting. |
 | [PlugKit](plugkit.md) · [plans](https://www.plugkit.co/) | Seven-day trial with the customer’s existing AI assistant. | $49/month covers five accounts. $97 covers 30, then additional account charges apply. X API costs are passed through separately. | Whether the sixth account prompts an in-chat offer. The public pricing table alone cannot tell us. |
 | [PropETL](propetl.md) · [onboarding](https://www.propetl.com/mcp) | Email verification issues a trial licence. Seven days without a card include mapping, validation and download. | A user can select paid access through Stripe. Solo is $48/month. Team adds seats. | Whether the client preserves an unfinished job when the trial expires. |
@@ -24,6 +25,8 @@ These are implementation references. Neither publishes conversion evidence here.
 - [Conyr error reference](https://conyr.ai/docs/agents/error-codes) shows an MCP monthly-limit response with usage, allowance, reset time and a plan link tagged with the source and reason. A short rate limit gives a retry delay. A paid-only endpoint identifies the required tier. A founder could measure which block led to an upgrade without sending customer queries to checkout.
 
 ## Design one upgrade path
+
+For safe, cheap public-data tasks, consider a **keyless evaluation stage** before the first account or trial. Make one genuine job succeed before asking for signup; provide limits and a clear authentication handoff when warranted. Distinguish account creation from payment. Measure whether the agent's demonstrated value produces an attributable human signup and later paid use, not merely a large request count. Compare to account-first onboarding; retain permission gates for private data and actions.
 
 1. **Define the smallest complete win.** Pick the first outcome the buyer can verify. A connection check proves setup. It rarely proves value. If a single answer solves the whole job, test a one-off fee or representative sample instead of manufacturing a monthly need.
 2. **Choose the scarce unit.** Use time when repeat value appears quickly, a capacity limit when usage grows with the customer, or metered access when jobs vary materially in cost. Compare against a paid pilot. Distinguish the first payment from later expansion. A free client, an included connector and an externally funded model are separate from free service.
