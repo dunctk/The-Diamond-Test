@@ -8,6 +8,7 @@ Start with the bottleneck in a real customer’s workflow. These examples show d
 
 | What the customer needs | Founder move | Commercial evidence |
 |---|---|---|
+| Evaluate a capability before signup | [Context.dev — Yahia Bakour](context-dev.md) removes credentials from the first bounded task | Founder-reported ~7% of daily signups from keyless tier; paid conversion unknown. |
 | Get the work done again tomorrow | [Postiz — Nevo David](postiz.md) made an existing scheduler operable by agents | $567,916 company MRR snapshot. Increment from agents unknown. |
 | See, edit and save the result here | [MagicPath — Pietro Schirano](magicpath.md) embedded an interactive canvas in ChatGPT | $500k first-week ARR attributed to the app by the founder. Long-term retention unknown. |
 | Create repeatable video variations | [Hypit — Alvin Chen and team](hypit.md) — give coding agents an editable video workflow | $8,925 company MRR |
